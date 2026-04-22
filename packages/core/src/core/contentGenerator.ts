@@ -58,6 +58,8 @@ export enum AuthType {
   USE_GEMINI = 'gemini',
   USE_VERTEX_AI = 'vertex-ai',
   USE_ANTHROPIC = 'anthropic',
+  USE_OLLAMA = 'ollama',
+  USE_LLAMA_CPP = 'llama.cpp',
 }
 
 /**
